@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "privacypreview-local"
+version = "0.1.0"
+description = "Local visual screenshot redaction with opaque flattened PNG output."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.4,<14"]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+privacypreview = "privacypreview:main"
+
+[project.gui-scripts]
+privacypreview-gui = "privacypreview_gui:launch"
+
+[tool.setuptools]
+py-modules = ["privacypreview", "privacypreview_gui"]
