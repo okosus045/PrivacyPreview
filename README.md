@@ -57,3 +57,5 @@ python privacypreview.py examples/synthetic-screenshot.png --suggest
 ```
 
 The OCR integration test is skipped if optional English Tesseract data is not installed. Tkinter code is compile-checked; desktop GUI and Windows runtime must still be independently tested on a display. MIT license; Pillow and optional Tesseract are separately licensed.
+
+Credential-label suggestions conservatively mask the rest of that OCR line, including additional passphrase words or an authorization-token value. This may obscure adjacent text and cannot identify every secret; review manually.

@@ -111,7 +111,7 @@ PATTERNS = (
     ('Email address', re.compile(r"(?i)\b[A-Z0-9._%+\-]+@[A-Z0-9.\-]+\.[A-Z]{2,}\b")),
     ('Possible phone', re.compile(r'(?<!\w)(?:\+?\d[\d ()\-.]{5,}\d)(?!\w)')),
     ('IPv4 address', re.compile(r'(?<![\d.])(?:\d{1,3}\.){3}\d{1,3}(?![\d.])')),
-    ('Credential label', re.compile(r'(?i)\b(?:password|passwd|passcode|secret|api[ _-]?key|token|authorization|пароль|секрет|токен)\s*[:=]\s*[^\s,;]+')),
+    ('Credential label', re.compile(r'(?i)\b(?:password|passwd|passcode|secret|api[ _-]?key|token|(?:proxy[ _-]?)?authorization|пароль|секрет|токен)\s*[:=]\s*\S.*')),
     ('Account or code', re.compile(r'(?i)\b(?:account(?:\s+(?:id|no\.?))?|user[ _-]?id|verification\s+code|otp|код|сч[её]т)\s*[:=]\s*[\w-]{4,}')),
     ('Link with secret', re.compile(r'(?i)https?://[^\s]+(?:token|secret|password|key|auth|session)=[^\s]+')),
 )
